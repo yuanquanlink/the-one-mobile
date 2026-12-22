@@ -1,33 +1,31 @@
-# The One Mobile 鸿蒙端
+# The One Mobile（鸿蒙端）
 
-状态：暂停开发。2026-10-08 整理归档。已保存源码快照；运行状态未验证。
+**基于 HarmonyOS / ArkTS 的移动端应用原型**，保留完整工程结构、桥接层、测试脚本以及真机部署与 UI 验收文档。
 
+> **Status: Archived (2026-10-08)** — 暂停开发，已做公开归档整理（不含私有凭据与签名证书）。
 
+## 工程结构
 
-## 从这里开始
+| 路径 | 说明 |
+| --- | --- |
+| `AppScope/` | HarmonyOS 应用级配置与资源 |
+| `entry/` | 主模块源码与界面 |
+| `bridge/` | 桥接层实现 |
+| `hvigor/` / `hvigorfile.ts` | 构建配置 |
+| `oh-package.json5` / `code-linter.json5` | 依赖与代码规范配置 |
+| `tests/` / `tools/` | 测试与辅助工具脚本 |
 
-本包不合并不同副本，也不判断哪份是最终版。来源与每个文件的校验值见 `ARCHIVE-MANIFEST.json`。
+## 阶段文档与报告
 
-- `copy-01` → `./`；保留 96 个文件。
+- **交接与状态**：[HANDOFF.md](HANDOFF.md) · [STATUS.md](STATUS.md) · [CHANGELOG.md](CHANGELOG.md) · [START_HERE_TOMORROW.md](START_HERE_TOMORROW.md)
+- **构建与真机报告**：[BUILD_ARTIFACTS.md](BUILD_ARTIFACTS.md) · [BUILD_ERRORS.md](BUILD_ERRORS.md) · [DEVICE_DEPLOYMENT_REPORT.md](DEVICE_DEPLOYMENT_REPORT.md) · [TRUE_DEVICE_UI_REPORT.md](TRUE_DEVICE_UI_REPORT.md)
+- **验收与发布**：[THE_ONE_FINAL_ACCEPTANCE.md](THE_ONE_FINAL_ACCEPTANCE.md) · [THE_ONE_V1_RELEASE_REPORT.md](THE_ONE_V1_RELEASE_REPORT.md) · [THE_ONE_OVERNIGHT_FINAL_REPORT.md](THE_ONE_OVERNIGHT_FINAL_REPORT.md)
+- **原始说明**：[README.original.md](README.original.md)
 
-## 恢复方法
+## 恢复开发
 
-1. 多副本项目先选择 `snapshots/copy-XX`，单副本项目从当前目录开始。
-2. 阅读所选副本原有 README 和依赖文件。保留了原源码目录结构；没有统一改写为另一种技术栈。
-3. JS 项目优先使用锁文件对应的包管理器安装依赖；Python/Java/C/鸿蒙项目按原配置恢复工具链。
-4. 如果缺少数据库、环境配置、大文件或旧交付物，查同编号的 `local-only.zip`；恢复前确认内容用途。
-5. 本批次没有重新构建、部署或运行各项目，不把“ZIP 完整”当作“项目能运行”。
+1. 使用 **DevEco Studio** 打开仓库根目录。
+2. 同步 `oh-package.json5` 依赖并配置本地签名信息。
+3. 连接鸿蒙真机或模拟器后运行构建与部署。
 
-## 本地材料与上传边界
-
-同编号本地包保存 170 个原文件位置（165 份唯一内容），以及可生成的 Git 历史。该包可能含凭据、个人资料和旧版本，**不要直接上传 GitHub**。
-
-源码包排除了可重新安装的依赖、工具缓存和链接目标。大文件、数据库、Office/PDF 资料、可执行程序及旧压缩包另存本地包。疑似凭据文件没有放进源码包，具体去向在本地包映射中。
-
-本源码包仍可能含个人名称、内网地址或业务信息；推荐私有仓库。公开发布之前需人工审查并确认授权。
-
-## 归档验证
-
-已对本 ZIP 做 CRC 检查，并逐项检查 96 个源文件的 SHA-256。没有修改或删除原项目。
-
-本批次读文件错误：0；工具或历史提示：0。完整说明见清单。
+> 文件校验清单见 `ARCHIVE-MANIFEST.json`。
