@@ -1,3 +1,5 @@
+> **The One 系列**：本仓库为 The One 体系成员，相关仓库：[the-one-life](https://github.com/yuanquanlink/the-one-life) · [the-one-dsh-plugins](https://github.com/yuanquanlink/the-one-dsh-plugins) · [genesis-os](https://github.com/yuanquanlink/genesis-os) · [agent-hub](https://github.com/yuanquanlink/agent-hub)。
+
 # The One Mobile（鸿蒙端）
 
 **基于 HarmonyOS / ArkTS 的移动端应用原型**，保留完整工程结构、桥接层、测试脚本以及真机部署与 UI 验收文档。
