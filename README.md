@@ -29,3 +29,17 @@
 3. 连接鸿蒙真机或模拟器后运行构建与部署。
 
 > 文件校验清单见 `ARCHIVE-MANIFEST.json`。
+
+## 开发历程
+
+The One Mobile 从 2026-09-01 的 HarmonyOS 工程骨架起步，09-02 加入本地桥接服务和本地优先工作流，09-03 打通 API 26 构建、完成签名安装，并在真机上修复了首页不显示的问题。
+
+仓库里已经保存了 CHANGELOG、交接说明和各轮结果、验收报告。下面这些文档补充仓库里没有的内容：09-01 的 v0.1 结果记录，以及原始 22 次提交的时间线。
+
+- [开发历程](docs/development-history.md)
+- [v0.1 本轮结果摘要（09-01）](docs/verification/v0.1-result-2026-09-01.md)
+- 小部分：[本地伴随桥接服务](docs/parts/companion-bridge.md) · [API 26 应用 Skill 验证](docs/parts/api26-skill-poc.md) · [空 Navigation 节点问题](docs/parts/empty-navigation-root.md)
+
+> 新增文档放在仓库根目录新建的 `docs/` 下，不改动根目录和 `entry/`、`bridge/` 中已有的文件，因此不会影响 `ARCHIVE-MANIFEST.json` 中记录的文件校验值。
+
+本地没有找到真机截图，所以暂时没有配图。
